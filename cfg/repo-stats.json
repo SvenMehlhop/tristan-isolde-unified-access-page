@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:51:26Z",
+  "generated_at": "2026-12-07T20:23:20Z",
   "source": "GitHub REST API + GitLab REST API (pre-computed)",
   "repos": {
     "github.com/absint/compcert": {
@@ -7,19 +7,19 @@
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/AbsInt/CompCert",
-      "stars": 2291,
-      "forks": 275,
-      "watchers": 62,
+      "stars": 2300,
+      "forks": 276,
+      "watchers": 63,
       "open_issues": 43,
       "commits": 3409,
       "contributors": 56,
       "language": "Rocq Prover",
       "license_spdx_id": "NOASSERTION",
       "default_branch": "master",
-      "pushed_at": "2026-11-24T17:18:55Z",
+      "pushed_at": "2026-12-01T17:29:20Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:35Z",
-      "etag": "\"8cd10dd10f957b65802ee47caa01594a27f2319ad2dfbca366ef8246a0726594\""
+      "fetched_at": "2026-12-07T20:22:29Z",
+      "etag": "\"28d81c30b54b40aae4155f9fd00b8ca9e45f56c664c895f33be0e86d5cb2208c\""
     },
     "github.com/alex2kameboss/ma-riscv-gnu-toolchain": {
       "repo": "github.com/alex2kameboss/MA-riscv-gnu-toolchain",
@@ -37,8 +37,8 @@
       "default_branch": "master",
       "pushed_at": "2026-10-20T11:48:55Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:23Z",
-      "etag": "\"2a90b05cf812a75d43b3827b6c45a6deb89e76557adaaa4ef3c78a2ee01d6f8c\""
+      "fetched_at": "2026-12-07T20:21:17Z",
+      "etag": "\"5384dc155624ab34cb4f8d2111f41cd746290e7b35d20d5cf502be800a523554\""
     },
     "github.com/alex2kameboss/matrixaccelerator": {
       "repo": "github.com/alex2kameboss/MatrixAccelerator",
@@ -56,15 +56,15 @@
       "default_branch": "master",
       "pushed_at": "2026-11-11T09:14:54Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:00Z",
-      "etag": "\"b71d3dd1700fb4a3594fcf705cae79e3644b7e794d40b94ea870f0fc74883494\""
+      "fetched_at": "2026-12-07T20:20:54Z",
+      "etag": "\"63d2ad15329c1b0501e9c54149c1e167bc8775ba2857f4a09ea5bc296e96b680\""
     },
     "github.com/antmicro/kenning": {
       "repo": "github.com/antmicro/kenning",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/antmicro/kenning",
-      "stars": 152,
+      "stars": 151,
       "forks": 16,
       "watchers": 11,
       "open_issues": 0,
@@ -75,8 +75,8 @@
       "default_branch": "main",
       "pushed_at": "2026-11-27T13:37:09Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:55Z",
-      "etag": "\"f1e700c0e2236444bf57a89c4eb7b41fb6c897632a23c0d18b8ec7463cf96a43\""
+      "fetched_at": "2026-12-07T20:22:49Z",
+      "etag": "\"d1ff49e5a7827cfa768f26a89366d2ebd37061cdeea9a50bf1d29501d09c26fe\""
     },
     "github.com/boschresearch/sunrise.demonstrator": {
       "repo": "github.com/boschresearch/sunrise.demonstrator",
@@ -94,8 +94,8 @@
       "default_branch": "master",
       "pushed_at": "2026-11-19T16:05:06Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:51:20Z",
-      "etag": "\"3860dd723e7fedfdc0ba8f4ae52442f78fb17774af6c1bc4302fbb81044b970f\""
+      "fetched_at": "2026-12-07T20:23:14Z",
+      "etag": "\"02b7fb8ce4d09bada1db9b57b4106ae90467b54da2d50c043ea820b5c3bcfb05\""
     },
     "github.com/bsc-loca/pqc-crystals-hls-accelerators": {
       "repo": "github.com/bsc-loca/PQC-Crystals-HLS-Accelerators",
@@ -113,8 +113,8 @@
       "default_branch": "main",
       "pushed_at": "2026-11-16T14:20:39Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:02Z",
-      "etag": "\"ecc549596dc33059c435e197e9d3a70168c4cbeb8114253ec3e2825bc9ac582e\""
+      "fetched_at": "2026-12-07T20:20:56Z",
+      "etag": "\"2338947b04ee31b163596f12a83260f9a42435450f114ff1829e1fbb6e69cddc\""
     },
     "github.com/bsc-loca/safesu": {
       "repo": "github.com/bsc-loca/SafeSU",
@@ -132,8 +132,8 @@
       "default_branch": "main",
       "pushed_at": "2026-11-26T10:16:42Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:52Z",
-      "etag": "\"2240c041d5ce33f073f9f8035da42269ad33dbed8b9037e5ba07346283c66d72\""
+      "fetched_at": "2026-12-07T20:20:46Z",
+      "etag": "\"c4ea9fad8a197b20d99fbd293a5820a6b3ecbae2696347f7e7bd5209576a6580\""
     },
     "github.com/bsc-loca/safeti": {
       "repo": "github.com/bsc-loca/SafeTI",
@@ -151,8 +151,8 @@
       "default_branch": "main",
       "pushed_at": "2026-11-26T14:43:11Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:42Z",
-      "etag": "\"4063daa9e4c0b3d1704fe73c786433574e9df47d18b8dc51ac08b9695187e69b\""
+      "fetched_at": "2026-12-07T20:20:34Z",
+      "etag": "\"25a9df766fa30dec646599edcdf73208e945befb39cf73163b4c25a3f7fa19a0\""
     },
     "github.com/cea-list/fault-resistant-partitioning": {
       "repo": "github.com/CEA-LIST/Fault-Resistant-Partitioning",
@@ -170,8 +170,8 @@
       "default_branch": "master",
       "pushed_at": "2024-08-23T02:00:31Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:51:24Z",
-      "etag": "\"09fbb9fbaaf1eaf4f5e581c33db840218aed5e326d311e3d281e2199df4b3641\""
+      "fetched_at": "2026-12-07T20:23:17Z",
+      "etag": "\"d9203275a745971ba544ad5601c132e394043746dd4339beae026128ba874a1a\""
     },
     "github.com/cea-list/uarchifi": {
       "repo": "github.com/CEA-LIST/uArchiFI",
@@ -189,8 +189,8 @@
       "default_branch": "main",
       "pushed_at": "2026-07-21T14:07:30Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:51:22Z",
-      "etag": "\"e9974d1a0b9b7b9d39b65620bb441a3743acdf8c7c1a68172cbe7e5cf42497f6\""
+      "fetched_at": "2026-12-07T20:23:15Z",
+      "etag": "\"fa3b476226ef6f4a18422f744ffa8356e2b50faa48e14c32250a8d66922a3d80\""
     },
     "github.com/cea-list/vxp_binutils": {
       "repo": "github.com/CEA-LIST/vxp_binutils",
@@ -208,8 +208,8 @@
       "default_branch": "master",
       "pushed_at": "2024-12-03T12:26:48Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:33Z",
-      "etag": "\"857521b6ed5a389a53703d471275c098ba254c4bea58f5740e0432c18e462737\""
+      "fetched_at": "2026-12-07T20:22:27Z",
+      "etag": "\"6d1c6d6bea3d457b54df61dceda0833689de508a905442ed388d80a7fca94d57\""
     },
     "github.com/cea-list/vxp_devkit": {
       "repo": "github.com/CEA-LIST/vxp_devkit",
@@ -227,15 +227,15 @@
       "default_branch": "master",
       "pushed_at": "2026-09-10T06:13:45Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:37Z",
-      "etag": "\"825671929310974232dee54f262679c44fcdb7bc99f9a61c1870e823f0cab74b\""
+      "fetched_at": "2026-12-07T20:22:31Z",
+      "etag": "\"1d02e835b621ebd1ba0522836f8635a65571a03e8f561414129cf499e537f92e\""
     },
     "github.com/cpc/openasip": {
       "repo": "github.com/cpc/openasip",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/cpc/openasip",
-      "stars": 201,
+      "stars": 202,
       "forks": 57,
       "watchers": 15,
       "open_issues": 29,
@@ -246,8 +246,8 @@
       "default_branch": "main",
       "pushed_at": "2026-10-28T07:35:20Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:51:18Z",
-      "etag": "\"d32681694327c63b88941fd41382260bfbfdd894c57b7cd2faadbcd68a3d1425\""
+      "fetched_at": "2026-12-07T20:23:12Z",
+      "etag": "\"d45a391c18caec72032e301ef12489d4176aa82869a113c43294515d728049db\""
     },
     "github.com/edge-group-polito/keccak": {
       "repo": "github.com/edge-group-polito/keccak",
@@ -265,8 +265,8 @@
       "default_branch": "main",
       "pushed_at": "2026-06-10T08:24:44Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:14Z",
-      "etag": "\"37bd0644c8c564acd0fe8adc0421ebea771cfa547c757fbdb8f3cd8931a0a09a\""
+      "fetched_at": "2026-12-07T20:22:09Z",
+      "etag": "\"7391b935a06461e213ee2d8eacb652ab00c8658839a1e753839f74bb7ec0301c\""
     },
     "github.com/edge-group-polito/pca": {
       "repo": "github.com/edge-group-polito/PCA",
@@ -284,8 +284,8 @@
       "default_branch": "main",
       "pushed_at": "2026-09-15T11:47:00Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:58Z",
-      "etag": "\"471b4c1d087651a0e8deef6b28be4afec86044e77eaadf30c3b8ad3c93baef2a\""
+      "fetched_at": "2026-12-07T20:20:52Z",
+      "etag": "\"88bfa0e50b3df04dae233c862c49421a52d5d596de615fa7b5e12ad2be542887\""
     },
     "github.com/eeeslab/corev-binutils-gdb": {
       "repo": "github.com/EEESlab/corev-binutils-gdb",
@@ -303,8 +303,8 @@
       "default_branch": "development",
       "pushed_at": "2023-11-17T11:00:25Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:31Z",
-      "etag": "\"2cd532fd527d2b93146830ae32b8095cbef2f9198d79103cb4fe08e76839aee1\""
+      "fetched_at": "2026-12-07T20:22:25Z",
+      "etag": "\"eeca6470edf1f5953a3f21d4b764100ae4e319d2db58d4a907376926d2276809\""
     },
     "github.com/eeeslab/corev-gcc": {
       "repo": "github.com/EEESlab/corev-gcc",
@@ -322,8 +322,8 @@
       "default_branch": "development",
       "pushed_at": "2023-11-20T17:00:09Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:29Z",
-      "etag": "\"a0a01006a9923f9eda4ffa5c288e0ad93d5f46b1bd192133b98c08c2d0946f46\""
+      "fetched_at": "2026-12-07T20:22:24Z",
+      "etag": "\"580fea30bff0ff3f3109f2785f61a2973dae4f7c1fa6e17345588dce7e320b9e\""
     },
     "github.com/eeeslab/gvsoc": {
       "repo": "github.com/EEESlab/gvsoc",
@@ -341,8 +341,8 @@
       "default_branch": "main",
       "pushed_at": "2023-11-17T13:48:13Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:51:13Z",
-      "etag": "\"df0df64caf8086a8575e4cc61c8a629e55d9a317e2af2f877e7521a33faaf5d8\""
+      "fetched_at": "2026-12-07T20:23:06Z",
+      "etag": "\"94130281e72b3240fc3cc7fe078e39559ce9eec60f7cc364776a8503f8618eab\""
     },
     "github.com/eml-eda/chessy": {
       "repo": "github.com/eml-eda/chessy",
@@ -360,8 +360,8 @@
       "default_branch": "main",
       "pushed_at": "2025-09-08T22:29:11Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:25Z",
-      "etag": "\"d116435e31fa468063faa76766e2eb0f9693d56b88f1ecfc7e6597a784e163ae\""
+      "fetched_at": "2026-12-07T20:21:19Z",
+      "etag": "\"8a405b3a6776e633e835a97cd161270abd46c59133408483fef62a6b807c926d\""
     },
     "github.com/eml-eda/depthwise-separable-fusion": {
       "repo": "github.com/eml-eda/depthwise-separable-fusion",
@@ -379,15 +379,15 @@
       "default_branch": "master",
       "pushed_at": "2025-05-28T09:55:09Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:18Z",
-      "etag": "\"bd2b6bfb9847d8883c652513312cb744ae0f00109c44ff2907dae5a217ec7d00\""
+      "fetched_at": "2026-12-07T20:21:12Z",
+      "etag": "\"4007609242f5a8f26b8fb0f4b97ddebfef5b69b39a6a63e151155193fa1f0d07\""
     },
     "github.com/eml-eda/match": {
       "repo": "github.com/eml-eda/match",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/eml-eda/match",
-      "stars": 37,
+      "stars": 38,
       "forks": 8,
       "watchers": 7,
       "open_issues": 0,
@@ -398,8 +398,8 @@
       "default_branch": "main",
       "pushed_at": "2026-10-12T13:37:47Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:54Z",
-      "etag": "\"ebf91e32799024a24c74ac10193cb0fde900f80a03f5c09dcb02c4509985a42c\""
+      "fetched_at": "2026-12-07T20:22:47Z",
+      "etag": "\"64e38c01e2909c2e44019cfdfb797d935ca145d4393ea814d7ce83b4fc8bd22c\""
     },
     "github.com/eml-eda/messy": {
       "repo": "github.com/eml-eda/messy",
@@ -417,15 +417,15 @@
       "default_branch": "main",
       "pushed_at": "2026-11-03T16:44:22Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:51:14Z",
-      "etag": "\"e497ec30eb0896a5c31421dc027506baf56f42326a797886cb580562f95b0dc1\""
+      "fetched_at": "2026-12-07T20:23:08Z",
+      "etag": "\"f727d59b1898dcca1ccc3d284064ee26397721efcdccc98d546a43469d2adb6a\""
     },
     "github.com/eml-eda/plinio": {
       "repo": "github.com/eml-eda/plinio",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/eml-eda/plinio",
-      "stars": 55,
+      "stars": 57,
       "forks": 5,
       "watchers": 3,
       "open_issues": 2,
@@ -436,8 +436,8 @@
       "default_branch": "main",
       "pushed_at": "2026-05-08T08:24:33Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:14Z",
-      "etag": "\"444806fc7a85c80aae2fdfc3cd31993904eb938dcffc40adf5a8ba6cc23a481f\""
+      "fetched_at": "2026-12-07T20:21:08Z",
+      "etag": "\"dc791716332d239340fff0f1d88629436b3bfac660475b2c26d9976f58695a9e\""
     },
     "github.com/eml-eda/pulp-nn-sparse": {
       "repo": "github.com/eml-eda/pulp-nn-sparse",
@@ -455,8 +455,8 @@
       "default_branch": "master",
       "pushed_at": "2025-02-12T10:47:56Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:12Z",
-      "etag": "\"69fec95894c5d6889107c4f650d0be01329c1a947c0f5cc683334cfbbddef67f\""
+      "fetched_at": "2026-12-07T20:21:06Z",
+      "etag": "\"822346e2a0dc1e37a3aaa6f6c168b91fef344255f7b07433e184ce7c67552abf\""
     },
     "github.com/eml-eda/riscv-nn": {
       "repo": "github.com/eml-eda/riscv-nn",
@@ -474,8 +474,8 @@
       "default_branch": "main",
       "pushed_at": "2023-10-30T16:21:35Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:48Z",
-      "etag": "\"e85395c8c95533b251f84d7bc83975b8a52afef8022fa04e66d91dcde154080d\""
+      "fetched_at": "2026-12-07T20:22:41Z",
+      "etag": "\"936df2004e084ea8a4aec3b17c9421aea11c693b8d4aa7043d6ce02ceb14ccc2\""
     },
     "github.com/esa-tu-darmstadt/scaie-v-2.0": {
       "repo": "github.com/esa-tu-darmstadt/SCAIE-V-2.0",
@@ -493,8 +493,8 @@
       "default_branch": "scalv2",
       "pushed_at": "2026-08-13T11:03:54Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:52Z",
-      "etag": "\"d2a3b3f005d6eedbfe2fa2aa832f8912bea774f8a60e170943a1a24f06b718ef\""
+      "fetched_at": "2026-12-07T20:21:46Z",
+      "etag": "\"a83626b9c81ee1528b9f02d745927bc039960001b1065de3c67eb8b2e7a7d5c7\""
     },
     "github.com/fraunhofer-ipms-dcc/trace-link": {
       "repo": "github.com/Fraunhofer-IPMS-DCC/Trace-Link",
@@ -512,8 +512,8 @@
       "default_branch": "main",
       "pushed_at": "2026-05-21T06:25:53Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:54Z",
-      "etag": "\"3235f9f1132ae04d37b758e6677cc3264d64704b00e38aea0be1943f1d0495af\""
+      "fetched_at": "2026-12-07T20:21:48Z",
+      "etag": "\"19a4379a82fdebe5758e8c7e17b69d100b039c6ba15692d91833e9f08e3122d7\""
     },
     "github.com/fzi-forschungszentrum-informatik/cosim-gen": {
       "repo": "github.com/fzi-forschungszentrum-informatik/cosim-gen",
@@ -531,8 +531,8 @@
       "default_branch": "main",
       "pushed_at": "2026-10-20T15:49:45Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:29Z",
-      "etag": "\"6d6e6475c1aa4bbef1207803f1994ceffaff1e06dbe1558f185a3e046de57245\""
+      "fetched_at": "2026-12-07T20:21:23Z",
+      "etag": "\"1516629e8b30b37b29fd91c03dfe7677f590e10ee2f229d79bfc21169df5938e\""
     },
     "github.com/fzi-forschungszentrum-informatik/safety-gen": {
       "repo": "github.com/fzi-forschungszentrum-informatik/safety-gen",
@@ -550,8 +550,8 @@
       "default_branch": "main",
       "pushed_at": "2026-10-19T08:54:04Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:21Z",
-      "etag": "\"115eef0ab9c7d1d33388391ec380a8d73551bfbdd8de52a7837ad968d0c5b152\""
+      "fetched_at": "2026-12-07T20:21:15Z",
+      "etag": "\"4189e9e8d50573eea2525bead62db346d6937ffb8234f3d2b836df6578a0f5d2\""
     },
     "github.com/heaplab/fpmix-isolde": {
       "repo": "github.com/HEAPLab/FPMIX-ISOLDE",
@@ -569,8 +569,8 @@
       "default_branch": "main",
       "pushed_at": "2026-09-14T19:19:47Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:50Z",
-      "etag": "\"6983ca393312ad87b1e08edb83d7c58dc39a836f7b1d3b551cd109f7622b9f9c\""
+      "fetched_at": "2026-12-07T20:20:44Z",
+      "etag": "\"d73c24c6f511b6a4bb7518a626ab1d7018c0babed621c731c788c74a00837d8e\""
     },
     "github.com/heaplab/lavinium": {
       "repo": "github.com/HEAPLab/Lavinium",
@@ -588,8 +588,8 @@
       "default_branch": "LaviniumRTSS2025",
       "pushed_at": "2026-09-03T08:27:51Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:33Z",
-      "etag": "\"405dc79f007c240efde57a2c74018607bbe9e980cbbcf945a4656b410c9df22f\""
+      "fetched_at": "2026-12-07T20:21:27Z",
+      "etag": "\"c91176903b84d066e84c7949436216ea37459ecb0c1577ecc88408f44b83a67c\""
     },
     "github.com/hm-aemy/verminator": {
       "repo": "github.com/hm-aemy/verminator",
@@ -607,8 +607,8 @@
       "default_branch": "main",
       "pushed_at": "2026-11-12T14:39:36Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:31Z",
-      "etag": "\"37a56cb61d0d008d57d2431b6fc664106d81dbda59bb4252f6d21ed24f59ab20\""
+      "fetched_at": "2026-12-07T20:21:25Z",
+      "etag": "\"710205cfae69b0b4506451fcac1ca518a6962901c12fafdee402618f45f2ac78\""
     },
     "github.com/infineon/ahb-crossbar-ip": {
       "repo": "github.com/Infineon/ahb-crossbar-ip",
@@ -626,8 +626,8 @@
       "default_branch": "master",
       "pushed_at": "2026-10-12T15:56:21Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:34Z",
-      "etag": "\"307a3d7aee8786b628a6bf17b86791018c27c8e1af3f40c2d82a6f16d6fd60c8\""
+      "fetched_at": "2026-12-07T20:20:27Z",
+      "etag": "\"5acbbbe4ec950ad308dc7c58a21e025b49022a9a3d3d25581387bafce4a3ad0d\""
     },
     "github.com/infineon/dual-channel-timer-ip": {
       "repo": "github.com/Infineon/dual-channel-timer-ip",
@@ -645,8 +645,8 @@
       "default_branch": "master",
       "pushed_at": "2026-10-12T16:03:18Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:38Z",
-      "etag": "\"a90492013d2c82a8ebcb292d4d0ee82dec30197ec657a4aab82151a5ce90e2fa\""
+      "fetched_at": "2026-12-07T20:20:31Z",
+      "etag": "\"48a5e6caccf911ca8b76e9471ea42a3d7c7c224dfcf9ba5e664c69a8547c93df\""
     },
     "github.com/infineon/programmable-interrupt-controller-ip": {
       "repo": "github.com/Infineon/programmable-interrupt-controller-ip",
@@ -664,8 +664,8 @@
       "default_branch": "master",
       "pushed_at": "2026-10-12T15:59:49Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:36Z",
-      "etag": "\"9c6ea4d5fe798621f1fac7a05b2478f6aeffba22ee2389d92f17becc9c5b6d9e\""
+      "fetched_at": "2026-12-07T20:20:29Z",
+      "etag": "\"256ac70d747f0caaa3c4f3c1aef4bcd243b90eed1a1e865fc18d28424a1e3f6e\""
     },
     "github.com/infineon/safety-security-control-unit-ip": {
       "repo": "github.com/Infineon/safety-security-control-unit-ip",
@@ -683,27 +683,27 @@
       "default_branch": "master",
       "pushed_at": "2026-10-12T17:33:28Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:45Z",
-      "etag": "\"050f1a9c58c00f8ff231b9e26516e1a8864ed3e9e6ed4876823061e0508dc1f3\""
+      "fetched_at": "2026-12-07T20:20:39Z",
+      "etag": "\"c70b768709646e96ff7061b4e77898b545893d4062f6df43ba9fcf1cbec792df\""
     },
     "github.com/kactus2/kactus2dev": {
       "repo": "github.com/kactus2/kactus2dev",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/kactus2/kactus2dev",
-      "stars": 265,
+      "stars": 267,
       "forks": 52,
       "watchers": 20,
       "open_issues": 36,
-      "commits": 4845,
+      "commits": 4854,
       "contributors": 28,
       "language": "C++",
       "license_spdx_id": "GPL-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-11-26T12:14:33Z",
+      "pushed_at": "2026-12-07T15:46:47Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:51:10Z",
-      "etag": "\"d3380d70acdff0b300a46d3a407795be6439610bc24dbbe120d64b3185b02051\""
+      "fetched_at": "2026-12-07T20:23:04Z",
+      "etag": "\"ceb0ff134d97ff78af163733b8ef83190e96a9d99cf10418cc1726f7e69c1b99\""
     },
     "github.com/mgologanu/mersennentt": {
       "repo": "github.com/mgologanu/MersenneNTT",
@@ -721,8 +721,8 @@
       "default_branch": "main",
       "pushed_at": "2026-10-04T16:16:00Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:04Z",
-      "etag": "\"5cfd189b7e282f1ddda3d644cf7daa5ab88792f26fecf78f422ea9d78612bfc3\""
+      "fetched_at": "2026-12-07T20:20:58Z",
+      "etag": "\"3c38a2aacb32e9ba8c9f7f0d3a3122c5fa598404c9d7bf995bb9b740278d24fb\""
     },
     "github.com/minres/coredsl": {
       "repo": "github.com/Minres/CoreDSL",
@@ -740,8 +740,8 @@
       "default_branch": "master",
       "pushed_at": "2026-07-22T14:32:57Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:51:05Z",
-      "etag": "\"bf1b655667fe60d826e5ff03d545b111962a640352bcafa5ae486c04b33b2125\""
+      "fetched_at": "2026-12-07T20:22:59Z",
+      "etag": "\"10532baa8800928926ab6cdf3d2880ac613267df05d44ac748a9da248a1ba77f\""
     },
     "github.com/minres/dbt-rise-riscv": {
       "repo": "github.com/Minres/DBT-RISE-RISCV",
@@ -759,8 +759,8 @@
       "default_branch": "main",
       "pushed_at": "2026-11-29T07:37:44Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:51:07Z",
-      "etag": "\"9cecaf4851478f71f3dcfe58efda010dbcbf907682f837b4a766ea7e833d8b47\""
+      "fetched_at": "2026-12-07T20:23:00Z",
+      "etag": "\"1f836b3d35e3e325d019f82ad5c4584ad9aacde9a13acdd808da75beda832f45\""
     },
     "github.com/minres/pysysc": {
       "repo": "github.com/Minres/PySysC",
@@ -778,8 +778,8 @@
       "default_branch": "master",
       "pushed_at": "2024-05-16T13:30:34Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:51:03Z",
-      "etag": "\"ec3bd578b0da67e3fe2e5b0eb5e7fe2a921c3c18a853b515fdc94dea3f6d337c\""
+      "fetched_at": "2026-12-07T20:22:57Z",
+      "etag": "\"a66e47f274ac1d78a1dd65efb3ac4abdafb8553973f2357e2056aac0728ccaef\""
     },
     "github.com/minres/systemc-components": {
       "repo": "github.com/Minres/SystemC-Components",
@@ -789,16 +789,16 @@
       "stars": 140,
       "forks": 41,
       "watchers": 9,
-      "open_issues": 9,
-      "commits": 2424,
+      "open_issues": 7,
+      "commits": 2449,
       "contributors": 34,
       "language": "C++",
       "license_spdx_id": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-11-30T11:51:40Z",
+      "pushed_at": "2026-12-06T21:37:47Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:51:01Z",
-      "etag": "\"db5a8ca72bcdec6e32a1b36886d1d9df694e20db34d563049028cfefc053a52f\""
+      "fetched_at": "2026-12-07T20:22:55Z",
+      "etag": "\"48f6531c1353bab91c025c049a1bc80dc4d8dc8bfca455651500321083172b65\""
     },
     "github.com/mpezzin/cv32e40p": {
       "repo": "github.com/MPEZZIN/cv32e40p",
@@ -816,8 +816,8 @@
       "default_branch": "master",
       "pushed_at": "2026-05-03T17:18:10Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:40Z",
-      "etag": "\"ab96cf27b19c3551fd6bbc2a027fbad60325383c486b50af6eecf0a6a2cc0164\""
+      "fetched_at": "2026-12-07T20:21:34Z",
+      "etag": "\"98c69ec32e4fe9638cf3156616afd4e3f9ecef8f6706b2fc3588f95f10ca8021\""
     },
     "github.com/mpezzin/gpio": {
       "repo": "github.com/MPEZZIN/gpio",
@@ -835,8 +835,8 @@
       "default_branch": "master",
       "pushed_at": "2024-11-04T22:21:16Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:56Z",
-      "etag": "\"9c892cdffa416c597c7d731aeea5bdcb7a5edcf4bafc764434b9486a9614edcc\""
+      "fetched_at": "2026-12-07T20:21:50Z",
+      "etag": "\"fb34a45efd2091cc27c6cc7f0de7c3ab5511886f06fdbf3121875e250b45f598\""
     },
     "github.com/mpezzin/obi_interconnect": {
       "repo": "github.com/MPEZZIN/obi_interconnect",
@@ -854,8 +854,8 @@
       "default_branch": "main",
       "pushed_at": "2025-02-02T20:05:09Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:10Z",
-      "etag": "\"15a91d8eda9c9002321efbcceee8f1970b0641229ea48d037141deabe19cb9c8\""
+      "fetched_at": "2026-12-07T20:22:04Z",
+      "etag": "\"95de452e4a8596a9d7c7a483009d7f497932aa28f291fdab1ef6b3554bc1a377\""
     },
     "github.com/mpezzin/spi_master": {
       "repo": "github.com/MPEZZIN/spi_master",
@@ -873,8 +873,8 @@
       "default_branch": "master",
       "pushed_at": "2019-10-08T12:46:26Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:59Z",
-      "etag": "\"aa22cd1c1925756fa16da779775ff1502c4ce57ac1094deea936ed505c9ab548\""
+      "fetched_at": "2026-12-07T20:21:54Z",
+      "etag": "\"bbbf731d1bdc2350913a3391c5902463e2a62893325ae679f7b3f45e5ee36ca9\""
     },
     "github.com/mpezzin/uart_16750": {
       "repo": "github.com/MPEZZIN/uart_16750",
@@ -892,8 +892,8 @@
       "default_branch": "master",
       "pushed_at": "2023-03-27T17:11:24Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:57Z",
-      "etag": "\"a03c9a4dc569bb8763be631af00a286bc126cfa7c06e4ffc3898657e5e6bd6da\""
+      "fetched_at": "2026-12-07T20:21:52Z",
+      "etag": "\"89adf7a6ba5c364071e8de140d5352cfb6ba25e5d52e9af2f79fbcbf04e73a9c\""
     },
     "github.com/neuromorphic-polito/reckon_to_riscv": {
       "repo": "github.com/neuromorphic-polito/reckon_to_RISCV",
@@ -911,8 +911,8 @@
       "default_branch": "main",
       "pushed_at": "2026-10-15T09:39:30Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:08Z",
-      "etag": "\"d37a2ecb8f8046b0bfd3c02f5267145aa169ff76cb5414d58ea91d6995dbf63a\""
+      "fetched_at": "2026-12-07T20:21:02Z",
+      "etag": "\"8365c5eeeca74f73b0a034608fbf479886161d1caa8ae2590832d47fe9e24597\""
     },
     "github.com/nxp-at-riviera/riviera_core": {
       "repo": "github.com/NXP-AT-RIVIERA/Riviera_core",
@@ -930,8 +930,8 @@
       "default_branch": "main",
       "pushed_at": "2025-06-16T08:25:13Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:50Z",
-      "etag": "\"94a40e8bae09039e5299479ec5f998c52799696c6a83d15c8424939305316459\""
+      "fetched_at": "2026-12-07T20:21:44Z",
+      "etag": "\"94dc3668d37443e931a2cb1d2dd1be411dfd2a4ab4a7fad9aba350ae76b355ea\""
     },
     "github.com/nxp-auto-tools/tools_adl": {
       "repo": "github.com/nxp-auto-tools/tools_adl",
@@ -949,8 +949,8 @@
       "default_branch": "main",
       "pushed_at": "2026-03-13T08:15:54Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:26Z",
-      "etag": "\"999a38bf81cf4362efcb490c95b0b47fc494299bcaa8d86cb90c7ea7c608c887\""
+      "fetched_at": "2026-12-07T20:22:20Z",
+      "etag": "\"e0deec1f15b24e6a1e802d5928a5951fbfb4ff43c7fc0827f382d661495e3ed5\""
     },
     "github.com/offis/isolde-tccp": {
       "repo": "github.com/offis/isolde-tccp",
@@ -968,15 +968,15 @@
       "default_branch": "main",
       "pushed_at": "2026-10-01T13:28:44Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:54Z",
-      "etag": "\"493a4f6463d1acaa79047c276502edbd99161a406fe10ac3ac2e2e4ca2689ee3\""
+      "fetched_at": "2026-12-07T20:20:48Z",
+      "etag": "\"f450fd00098e0d388e160e96b4c27b384572f16b76a8898614a74f57b3630ad2\""
     },
     "github.com/openhwfoundation/core-v-verif": {
       "repo": "github.com/openhwfoundation/core-v-verif",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/openhwfoundation/core-v-verif",
-      "stars": 744,
+      "stars": 746,
       "forks": 332,
       "watchers": 51,
       "open_issues": 169,
@@ -987,8 +987,8 @@
       "default_branch": "master",
       "pushed_at": "2026-11-23T16:51:54Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:46Z",
-      "etag": "\"0b4862e957dc082d9b64ac8f7f064d880f33bd116b7062a7ef76c80194fb5e65\""
+      "fetched_at": "2026-12-07T20:21:41Z",
+      "etag": "\"c4d7b0acdea05fb728a164d2b052209c35caf36b2abbb56a0ca497e7847a3f5d\""
     },
     "github.com/openhwfoundation/cv-hpdcache": {
       "repo": "github.com/openhwfoundation/cv-hpdcache",
@@ -996,7 +996,7 @@
       "host": "github.com",
       "html_url": "https://github.com/openhwfoundation/cv-hpdcache",
       "stars": 124,
-      "forks": 62,
+      "forks": 63,
       "watchers": 14,
       "open_issues": 9,
       "commits": 407,
@@ -1006,65 +1006,65 @@
       "default_branch": "master",
       "pushed_at": "2026-11-27T12:18:49Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:02Z",
-      "etag": "\"067f1495e6b49f64f2b51fd7cbaef248af81e5293f99e65e400a360ba0bde674\""
+      "fetched_at": "2026-12-07T20:21:56Z",
+      "etag": "\"70a4ec35be3e8ad822028924784063dc8668d0ba35bfcadf5a6392585827083f\""
     },
     "github.com/openhwfoundation/cva6": {
       "repo": "github.com/openhwfoundation/cva6",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/openhwfoundation/cva6",
-      "stars": 3223,
-      "forks": 1070,
-      "watchers": 91,
-      "open_issues": 359,
-      "commits": 8130,
-      "contributors": 257,
+      "stars": 3239,
+      "forks": 1078,
+      "watchers": 90,
+      "open_issues": 307,
+      "commits": 8209,
+      "contributors": 264,
       "language": "Assembly",
       "license_spdx_id": "NOASSERTION",
       "default_branch": "main",
-      "pushed_at": "2026-11-30T09:46:53Z",
+      "pushed_at": "2026-12-07T16:13:07Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:31Z",
-      "etag": "\"9131474e132f940e8e75104d728bc9a958734bba7caecfb37eac7fa48dbba61b\""
+      "fetched_at": "2026-12-07T20:20:22Z",
+      "etag": "\"b9033823d5dc00b8635bd4e447f0e86696f092cdb809de68e53be840242f6491\""
     },
     "github.com/openhwfoundation/cve2": {
       "repo": "github.com/openhwfoundation/cve2",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/openhwfoundation/cve2",
-      "stars": 75,
-      "forks": 49,
+      "stars": 76,
+      "forks": 50,
       "watchers": 7,
-      "open_issues": 173,
-      "commits": 2363,
-      "contributors": 101,
+      "open_issues": 176,
+      "commits": 2366,
+      "contributors": 102,
       "language": "SystemVerilog",
       "license_spdx_id": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-10-09T17:02:04Z",
+      "pushed_at": "2026-12-07T02:03:42Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:38Z",
-      "etag": "\"8a9291ceaccebe7abbefff8459dfff8d9cc5f5a935c653023e29b5570424ae17\""
+      "fetched_at": "2026-12-07T20:21:32Z",
+      "etag": "\"a3569f4eea98c2fd477fa344dc435ae0394d351000b2dcb64f466f989461ed06\""
     },
     "github.com/openhwfoundation/cvfpu": {
       "repo": "github.com/openhwfoundation/cvfpu",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/openhwfoundation/cvfpu",
-      "stars": 658,
-      "forks": 184,
+      "stars": 661,
+      "forks": 188,
       "watchers": 35,
-      "open_issues": 21,
-      "commits": 331,
+      "open_issues": 27,
+      "commits": 334,
       "contributors": 36,
       "language": "SystemVerilog",
       "license_spdx_id": "Apache-2.0",
       "default_branch": "develop",
-      "pushed_at": "2026-11-25T11:32:22Z",
+      "pushed_at": "2026-12-07T12:29:38Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:48Z",
-      "etag": "\"878eeec8ed6266bc4c9b7d721910130aecb288c2b7b8eec79bfd065727d2daec\""
+      "fetched_at": "2026-12-07T20:20:42Z",
+      "etag": "\"ec27b8845523465ba9599a6498272ed5ca7be70d7b2faf964f9205e58e90b905\""
     },
     "github.com/openhwfoundation/meta-cva6-yocto": {
       "repo": "github.com/openhwfoundation/meta-cva6-yocto",
@@ -1082,46 +1082,46 @@
       "default_branch": "main",
       "pushed_at": "2026-01-26T11:47:10Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:42Z",
-      "etag": "\"47081a1a1545e0b97ca050d21eb05e68f1c2860e7881f13eeed9c5be34b1c5bf\""
+      "fetched_at": "2026-12-07T20:22:36Z",
+      "etag": "\"26aae3b5270e106918e3fcf31b76c829b3e74a97339b23bd1a5236b081ba3f47\""
     },
     "github.com/pulp-platform/ara": {
       "repo": "github.com/pulp-platform/ara",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/pulp-platform/ara",
-      "stars": 578,
-      "forks": 223,
+      "stars": 581,
+      "forks": 227,
       "watchers": 19,
-      "open_issues": 199,
-      "commits": 1863,
+      "open_issues": 209,
+      "commits": 1865,
       "contributors": 27,
       "language": "C",
       "license_spdx_id": "NOASSERTION",
       "default_branch": "main",
-      "pushed_at": "2026-11-30T15:11:07Z",
+      "pushed_at": "2026-12-05T22:06:28Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:40Z",
-      "etag": "\"7cfb466f4c4ca5dbb99fc5eb59b7a11b49fea6ec4469527e7396ca7ac0af2eed\""
+      "fetched_at": "2026-12-07T20:20:32Z",
+      "etag": "\"10db45f9732134bd8ae9c662ab7dd0bac754b4395bcae5122d2de8af630c66a2\""
     },
     "github.com/pulp-platform/axi": {
       "repo": "github.com/pulp-platform/axi",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/pulp-platform/axi",
-      "stars": 1768,
-      "forks": 382,
+      "stars": 1781,
+      "forks": 384,
       "watchers": 39,
-      "open_issues": 73,
-      "commits": 1466,
-      "contributors": 71,
+      "open_issues": 69,
+      "commits": 1468,
+      "contributors": 72,
       "language": "SystemVerilog",
       "license_spdx_id": "NOASSERTION",
       "default_branch": "master",
-      "pushed_at": "2026-11-23T18:25:25Z",
+      "pushed_at": "2026-12-04T13:48:51Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:08Z",
-      "etag": "\"cb80b54bc779898d7401ce9be4059c19aaa77d2a4c4525de984e83808d5ada9e\""
+      "fetched_at": "2026-12-07T20:22:02Z",
+      "etag": "\"2240e0c948085f1e7cd2c6aa6324e7e4bff58e87f73587eb08d7fc19ec642723\""
     },
     "github.com/pulp-platform/axi_llc": {
       "repo": "github.com/pulp-platform/axi_llc",
@@ -1139,8 +1139,8 @@
       "default_branch": "master",
       "pushed_at": "2026-10-22T10:13:48Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:06Z",
-      "etag": "\"2aa8abe22d0e326657359c1ae2ed6ba26ed78bed37a9cb4c4decaa9fae701336\""
+      "fetched_at": "2026-12-07T20:22:00Z",
+      "etag": "\"b64868798f65b82716f3ca148d946ae2ff651a06ed925131b6a9c9dbe2d2de8f\""
     },
     "github.com/pulp-platform/clic": {
       "repo": "github.com/pulp-platform/clic",
@@ -1158,8 +1158,8 @@
       "default_branch": "master",
       "pushed_at": "2026-11-04T22:02:09Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:04Z",
-      "etag": "\"a7855658e6e27e73af52709c4bce177fba9bb97a23eeee5e351a5eedd88b9ea7\""
+      "fetched_at": "2026-12-07T20:21:58Z",
+      "etag": "\"0b3c8b6eb560ecd855fd70d80704688e1f3a072bd4e36fe287072d22021b7d4a\""
     },
     "github.com/pulp-platform/cv32e40p": {
       "repo": "github.com/pulp-platform/cv32e40p",
@@ -1177,8 +1177,8 @@
       "default_branch": "master",
       "pushed_at": "2026-07-16T21:43:27Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:42Z",
-      "etag": "\"de302af3e68211bb9bb02d0c897cc9ed3780941ed9cef7f5411e95d458d5717a\""
+      "fetched_at": "2026-12-07T20:21:36Z",
+      "etag": "\"6a4bf40c8ec4a64a1d57a672fa7ff4974496186d67e93e9f9d8b3ea9f53c3d42\""
     },
     "github.com/pulp-platform/cva6": {
       "repo": "github.com/pulp-platform/cva6",
@@ -1196,15 +1196,15 @@
       "default_branch": "pulp-v3",
       "pushed_at": "2026-11-30T10:28:23Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:44Z",
-      "etag": "\"be1723681e0877b933de471d2c31978af4c786953d75982fedf9243b9814cda0\""
+      "fetched_at": "2026-12-07T20:21:38Z",
+      "etag": "\"6d7a371f88b7afb1cc30c03898c1deea1f5988510d2e9ef2783ffb0f7aa22164\""
     },
     "github.com/pulp-platform/hci": {
       "repo": "github.com/pulp-platform/hci",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/pulp-platform/hci",
-      "stars": 17,
+      "stars": 18,
       "forks": 21,
       "watchers": 3,
       "open_issues": 9,
@@ -1215,8 +1215,8 @@
       "default_branch": "master",
       "pushed_at": "2026-11-30T13:42:48Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:18Z",
-      "etag": "\"9742972029a86a9121f806d24be88134e5094f499a0bb5560b867fe83f6c3169\""
+      "fetched_at": "2026-12-07T20:22:12Z",
+      "etag": "\"77e865644420cabb8031a1dd55cdd860ff4e9350d403b5c96794722c7a1385b2\""
     },
     "github.com/pulp-platform/opentitan": {
       "repo": "github.com/pulp-platform/opentitan",
@@ -1227,15 +1227,15 @@
       "forks": 4,
       "watchers": 0,
       "open_issues": 1,
-      "commits": 17076,
+      "commits": 1,
       "contributors": 167,
       "language": null,
       "license_spdx_id": "Apache-2.0",
       "default_branch": "master",
       "pushed_at": "2026-05-08T07:56:19Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:44Z",
-      "etag": "\"9fe982f7fba4c389a0338d54ad6ad3d81d4a187887717d858e1a1f81db4a939b\""
+      "fetched_at": "2026-12-07T20:20:37Z",
+      "etag": "\"00cf0165dbe1633dffe24ab166a37e2bba8e9c25e096f72931552d8aea21c76d\""
     },
     "github.com/pulp-platform/pulp-riscv-gnu-toolchain": {
       "repo": "github.com/pulp-platform/pulp-riscv-gnu-toolchain",
@@ -1253,8 +1253,8 @@
       "default_branch": "master",
       "pushed_at": "2025-08-19T15:42:14Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:27Z",
-      "etag": "\"321cc7c585f5d9a3fdfda41de9cca3bc132ac19cdd423a7fa0e1628486e43d10\""
+      "fetched_at": "2026-12-07T20:22:22Z",
+      "etag": "\"950639f54ace1a53e4e4ce4acf99f68b2b49109804487012b91c59aa3457b513\""
     },
     "github.com/pulp-platform/pulp-transformer": {
       "repo": "github.com/pulp-platform/pulp-transformer",
@@ -1272,8 +1272,8 @@
       "default_branch": "main",
       "pushed_at": "2024-09-02T12:06:07Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:16Z",
-      "etag": "\"e6c7d3dae5c5d5944a5c422dd1c1162234aa636a259cb822190a8964841b4010\""
+      "fetched_at": "2026-12-07T20:21:10Z",
+      "etag": "\"1d45089b373c26b2fe76b90892915ab356a6ccc067c84cfec796e87793d7b18a\""
     },
     "github.com/pulp-platform/pulp_cluster": {
       "repo": "github.com/pulp-platform/pulp_cluster",
@@ -1289,20 +1289,20 @@
       "language": "SystemVerilog",
       "license_spdx_id": "NOASSERTION",
       "default_branch": "master",
-      "pushed_at": "2026-11-27T08:57:04Z",
+      "pushed_at": "2026-12-01T13:27:39Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:56Z",
-      "etag": "\"1bbd4b25c411c0d07aa7bd0ec438b0df85ee19544d46c9f88a24d3165ff63cad\""
+      "fetched_at": "2026-12-07T20:20:50Z",
+      "etag": "\"2fde8274e3b473a989d17fc5ca74a9023ceba1f92fffcb90e0d70cb93740e037\""
     },
     "github.com/pulp-platform/redmule": {
       "repo": "github.com/pulp-platform/redmule",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/pulp-platform/redmule",
-      "stars": 129,
+      "stars": 132,
       "forks": 30,
       "watchers": 4,
-      "open_issues": 5,
+      "open_issues": 6,
       "commits": 316,
       "contributors": 15,
       "language": "SystemVerilog",
@@ -1310,8 +1310,8 @@
       "default_branch": "devel",
       "pushed_at": "2026-11-25T13:45:42Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:20Z",
-      "etag": "\"f987f633ac6e23519ed41ce926a117a4d8b5e5a8d4957b182afa24d743bb15a8\""
+      "fetched_at": "2026-12-07T20:22:14Z",
+      "etag": "\"ee39ec921c267248706be1b7713d5c2c94da887e4ada34d5601f36a2390062f3\""
     },
     "github.com/pulp-platform/udma_core": {
       "repo": "github.com/pulp-platform/udma_core",
@@ -1329,46 +1329,46 @@
       "default_branch": "master",
       "pushed_at": "2023-05-10T15:06:27Z",
       "archived": true,
-      "fetched_at": "2026-11-30T19:50:16Z",
-      "etag": "\"848a7f803a2535e26f4b381ca1b30b9da25d698d6e45ff264e393676582e00d3\""
+      "fetched_at": "2026-12-07T20:22:10Z",
+      "etag": "\"87a7fcd3e27c6f31719f7364b98a9100de53ea70928507d399f654502a6c8558\""
     },
     "github.com/renode/renode": {
       "repo": "github.com/renode/renode",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/renode/renode",
-      "stars": 3208,
-      "forks": 578,
+      "stars": 3244,
+      "forks": 582,
       "watchers": 74,
-      "open_issues": 474,
-      "commits": 7141,
+      "open_issues": 494,
+      "commits": 7185,
       "contributors": 140,
       "language": "RobotFramework",
       "license_spdx_id": "NOASSERTION",
       "default_branch": "master",
-      "pushed_at": "2026-11-30T16:03:21Z",
+      "pushed_at": "2026-12-07T16:37:34Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:24Z",
-      "etag": "\"6f083606a66ca2ede8641b87ef1f80320b87bf5e54be018e3cc825615f488233\""
+      "fetched_at": "2026-12-07T20:22:18Z",
+      "etag": "\"b22d67348e5b65f9ae5bbd57f9db8dab10a2229eba3573c494e9b1fad39db08c\""
     },
     "github.com/riscv-software-src/riscv-isa-sim": {
       "repo": "github.com/riscv-software-src/riscv-isa-sim",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/riscv-software-src/riscv-isa-sim",
-      "stars": 3289,
-      "forks": 1151,
+      "stars": 3296,
+      "forks": 1157,
       "watchers": 134,
-      "open_issues": 462,
-      "commits": 4518,
-      "contributors": 251,
+      "open_issues": 445,
+      "commits": 4630,
+      "contributors": 256,
       "language": "C++",
       "license_spdx_id": "NOASSERTION",
       "default_branch": "master",
-      "pushed_at": "2026-11-29T12:13:30Z",
+      "pushed_at": "2026-12-07T04:35:04Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:51:16Z",
-      "etag": "\"a55bd00b79906c47a62b9644cbdf0f4917af9b04263b1caa007e5a0088560336\""
+      "fetched_at": "2026-12-07T20:23:10Z",
+      "etag": "\"54aec405f1852e44a08875b37c9bca89671afaa395ecbdde12e303e4fa18ca3d\""
     },
     "github.com/rtic-rs/rtic": {
       "repo": "github.com/rtic-rs/rtic",
@@ -1376,7 +1376,7 @@
       "host": "github.com",
       "html_url": "https://github.com/rtic-rs/rtic",
       "stars": 2444,
-      "forks": 272,
+      "forks": 273,
       "watchers": 34,
       "open_issues": 63,
       "commits": 2112,
@@ -1384,10 +1384,10 @@
       "language": "Rust",
       "license_spdx_id": "Apache-2.0",
       "default_branch": "master",
-      "pushed_at": "2026-11-30T16:22:38Z",
+      "pushed_at": "2026-12-07T16:22:44Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:52Z",
-      "etag": "\"7bc09b495fb4918543768acfad03f24d4f33fe216122d413c8761debca5e9d2c\""
+      "fetched_at": "2026-12-07T20:22:45Z",
+      "etag": "\"cb6b6c0008e1bef765807cac9cf126aac9ef0a1e9919bdd96ec47fc0f4cf72c8\""
     },
     "github.com/semify-eda/tristan": {
       "repo": "github.com/semify-eda/tristan",
@@ -1405,8 +1405,8 @@
       "default_branch": "main",
       "pushed_at": "2026-07-06T13:25:59Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:48Z",
-      "etag": "\"ab2df3a81ec0013a237689d1e7e498d36a4a6e6b372774ef37321739687b8046\""
+      "fetched_at": "2026-12-07T20:21:43Z",
+      "etag": "\"bd581f76f615b485cd660775fa8b2f7d242b15b8595de4f81d3ebb557c573f40\""
     },
     "github.com/silvacof/ppm-dse": {
       "repo": "github.com/SilvacoF/PPM-DSE",
@@ -1424,8 +1424,8 @@
       "default_branch": "main",
       "pushed_at": "2026-09-30T10:35:41Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:27Z",
-      "etag": "\"2fb8944125400e677bf0d67bd20666dce40ac85e634774ecac1f42ac1bfd7086\""
+      "fetched_at": "2026-12-07T20:21:20Z",
+      "etag": "\"88ead05602db71dcdf2d937daa204c34969f441981d397851a82bb6f7ded2ee9\""
     },
     "github.com/sirazvan/twister_fft": {
       "repo": "github.com/sirazvan/twister_FFT",
@@ -1443,8 +1443,8 @@
       "default_branch": "isolde",
       "pushed_at": "2026-10-01T10:50:09Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:10Z",
-      "etag": "\"c51a91dd9ae01e8a69a2b65de21c818ff51c1a94d2d07e93aa35e31af684f1ab\""
+      "fetched_at": "2026-12-07T20:21:04Z",
+      "etag": "\"1bb2c54bc985784219c9ecc4515224aba677369e477213efc6c389e2a477f2f7\""
     },
     "github.com/soc-hub-fi/keelhaul": {
       "repo": "github.com/soc-hub-fi/keelhaul",
@@ -1462,8 +1462,8 @@
       "default_branch": "main",
       "pushed_at": "2024-09-02T13:09:33Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:50Z",
-      "etag": "\"864d56b55ddf9a82fb393cee91e41a6d5681aeba7b41577727e59ad5e496d273\""
+      "fetched_at": "2026-12-07T20:22:43Z",
+      "etag": "\"d092d878bec2b92d996a2a4d63952b5ca9236524e020be5e18386d85cd9bc593\""
     },
     "github.com/soc-hub-fi/spede": {
       "repo": "github.com/soc-hub-fi/spede",
@@ -1481,8 +1481,8 @@
       "default_branch": "main",
       "pushed_at": "2026-06-08T16:52:31Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:22Z",
-      "etag": "\"f3cc7e5fdd2602598494bdf9688e3e19a7e00c86c9df008bd400e5c88ebb5f14\""
+      "fetched_at": "2026-12-07T20:22:16Z",
+      "etag": "\"3ce4f21f61fa08a90a1b9de9f2953216e56e7dadcf07eff6430ec8bfe5a52198\""
     },
     "github.com/synthara/core-v-verif-v2": {
       "repo": "github.com/synthara/core-v-verif-v2",
@@ -1500,8 +1500,8 @@
       "default_branch": "master",
       "pushed_at": "2026-03-06T15:53:11Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:51:26Z",
-      "etag": "\"164e347668468cc3d07d2975340914c4004f26a8ec2c502808f5a88cab27f2f2\""
+      "fetched_at": "2026-12-07T20:23:19Z",
+      "etag": "\"eb48d071269e6d25f9a24b138c72f3f50db43e627869c65e3729a13d038ea93b\""
     },
     "github.com/thalesgroup/cva6-eclipse-demo": {
       "repo": "github.com/ThalesGroup/cva6-eclipse-demo",
@@ -1519,8 +1519,8 @@
       "default_branch": "main",
       "pushed_at": "2023-12-06T09:50:17Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:44Z",
-      "etag": "\"b811c06acfaafa0a7e285e426f365a7dca5766ff69f0aefb6fddd25a87100925\""
+      "fetched_at": "2026-12-07T20:22:38Z",
+      "etag": "\"c372d7f2cf23ea2462ab7a7714150945498548c30f237d4c8483d24f0de8a319\""
     },
     "github.com/tianhailiu/tristan-cloud-connector": {
       "repo": "github.com/tianhailiu/tristan-cloud-connector",
@@ -1538,8 +1538,8 @@
       "default_branch": "main",
       "pushed_at": "2026-06-11T14:47:46Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:46Z",
-      "etag": "\"f6f3d3a44dcf318f85fcdd3c02281d72d6d738534a5b44705e5deaf696c7167f\""
+      "fetched_at": "2026-12-07T20:22:40Z",
+      "etag": "\"a528e10181e9345d027840abd83f9ba727ae015a30c45cc3f7ba919b88c6c509\""
     },
     "github.com/tianhailiu/tristan-device-client": {
       "repo": "github.com/tianhailiu/tristan-device-client",
@@ -1557,8 +1557,8 @@
       "default_branch": "main",
       "pushed_at": "2024-10-10T08:16:58Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:57Z",
-      "etag": "\"2d580fad87f7b8618d29eec23b0475dae81bf98fb165d591c77a85037096f302\""
+      "fetched_at": "2026-12-07T20:22:51Z",
+      "etag": "\"70225dccf3f2db3e8f82ac6878c71da176e4f267df16a3f838f3c3df8a6b826b\""
     },
     "github.com/tum-ei-eda/etiss": {
       "repo": "github.com/tum-ei-eda/etiss",
@@ -1576,8 +1576,8 @@
       "default_branch": "master",
       "pushed_at": "2026-11-14T06:58:23Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:59Z",
-      "etag": "\"0c900ce2bbcc26042d3bafcdecae0375ed23c77836d4448f8cfa6593a438b716\""
+      "fetched_at": "2026-12-07T20:22:53Z",
+      "etag": "\"fdcdecd80d731d4456de796ba77c57a33035c40e97e5dcf3648105435e3384b2\""
     },
     "github.com/tum-ei-eda/muriscv-nn": {
       "repo": "github.com/tum-ei-eda/muriscv-nn",
@@ -1595,8 +1595,8 @@
       "default_branch": "master",
       "pushed_at": "2026-11-28T15:57:20Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:36Z",
-      "etag": "\"13e254a3b8933f47e020d271f0509f1e58af953ad37ae4425544bf558a1a9105\""
+      "fetched_at": "2026-12-07T20:21:29Z",
+      "etag": "\"e8f3c27765113980303a7875de3914b19ac9dce6de74cd12fcabad96024d40f8\""
     },
     "github.com/wutevaaa/crypto-library-for-embedded-or-custom-devices": {
       "repo": "github.com/Wutevaaa/Crypto-library-for-embedded-or-custom-devices",
@@ -1614,8 +1614,8 @@
       "default_branch": "main",
       "pushed_at": "2026-10-09T06:39:36Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:06Z",
-      "etag": "\"614ed5a25b2dac837581b47d356c8ed20b3737b144a93dfd65e575f8a7b60a40\""
+      "fetched_at": "2026-12-07T20:21:00Z",
+      "etag": "\"3fee18ed6fc8d26c381f05271ddd81801fa6c8b513db1690ebed1e3d0005fdcd\""
     },
     "github.com/yongatek/efpga": {
       "repo": "github.com/yongatek/eFPGA",
@@ -1633,46 +1633,46 @@
       "default_branch": "main",
       "pushed_at": "2026-06-10T06:57:31Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:12Z",
-      "etag": "\"f0bf5852f6a58f64b8e5eaa84be367dcb02d2480096023a0f5ccf17e2cdeef9a\""
+      "fetched_at": "2026-12-07T20:22:06Z",
+      "etag": "\"367c217c755a1b68c1623b4e55dc98a2810de293ace330a4af1e12e18aec5620\""
     },
     "github.com/yosyshq/yosys": {
       "repo": "github.com/YosysHQ/yosys",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/YosysHQ/yosys",
-      "stars": 4937,
-      "forks": 1216,
+      "stars": 4959,
+      "forks": 1217,
       "watchers": 122,
-      "open_issues": 601,
-      "commits": 18634,
-      "contributors": 378,
+      "open_issues": 609,
+      "commits": 18706,
+      "contributors": 380,
       "language": "C++",
       "license_spdx_id": "ISC",
       "default_branch": "main",
-      "pushed_at": "2026-11-30T19:34:39Z",
+      "pushed_at": "2026-12-07T19:57:49Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:51:09Z",
-      "etag": "\"1dcc1c8d6bf3bbfbfa391103ce5892b7572eb4048d33049085ee34827d49583c\""
+      "fetched_at": "2026-12-07T20:23:02Z",
+      "etag": "\"09b47d0824249085015ed948e80c0b19ac64c964829bb5a5f5ab1c088eded495\""
     },
     "github.com/zephyrproject-rtos/zephyr": {
       "repo": "github.com/zephyrproject-rtos/zephyr",
       "provider": "github",
       "host": "github.com",
       "html_url": "https://github.com/zephyrproject-rtos/zephyr",
-      "stars": 17223,
-      "forks": 10614,
+      "stars": 17279,
+      "forks": 10671,
       "watchers": 405,
-      "open_issues": 5070,
-      "commits": 161939,
-      "contributors": 4928,
+      "open_issues": 5163,
+      "commits": 163184,
+      "contributors": 4977,
       "language": "C",
       "license_spdx_id": "Apache-2.0",
       "default_branch": "main",
-      "pushed_at": "2026-11-30T18:54:04Z",
+      "pushed_at": "2026-12-07T19:59:09Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:50:39Z",
-      "etag": "\"e244db475d0f1569501870abb81fe3ba433b7315563031b561d650d208586e54\""
+      "fetched_at": "2026-12-07T20:22:33Z",
+      "etag": "\"eeff8152ab69e6152986e4920d8656153e1ea383b111c3b76acd5b5146881187\""
     },
     "gitlab.com/catalin.ciobanu/polymem_system_verilog": {
       "repo": "gitlab.com/catalin.ciobanu/PolyMem_System_Verilog",
@@ -1690,7 +1690,7 @@
       "default_branch": "master",
       "pushed_at": "2026-10-20T11:37:45.742Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:51Z",
+      "fetched_at": "2026-12-07T20:20:44Z",
       "etag": "W/\"018e62565f5ec3f3190185e75665ae39\""
     },
     "gitlab.com/selene-riscv-platform/davos": {
@@ -1709,7 +1709,7 @@
       "default_branch": "master",
       "pushed_at": "2026-10-05T15:15:30.448Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:49:27Z",
+      "fetched_at": "2026-12-07T20:21:21Z",
       "etag": "W/\"7242b9454130f5d27a16a09034f684c5\""
     },
     "gitlab.com/selene-riscv-platform/euros2pronoc": {
@@ -1728,7 +1728,7 @@
       "default_branch": "main",
       "pushed_at": "2026-09-18T23:00:51.836Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:32Z",
+      "fetched_at": "2026-12-07T20:20:23Z",
       "etag": "W/\"6378d5f41b48cb9ea5e8bf15e95dbabf\""
     },
     "gitlab.com/selene-riscv-platform/selene-hardware": {
@@ -1740,15 +1740,15 @@
       "forks": 0,
       "watchers": null,
       "open_issues": 0,
-      "commits": 19,
+      "commits": 20,
       "contributors": 7,
       "language": null,
       "license_spdx_id": null,
       "default_branch": "master",
-      "pushed_at": "2026-10-16T08:50:38.325Z",
+      "pushed_at": "2026-12-07T15:12:27.467Z",
       "archived": false,
-      "fetched_at": "2026-11-30T19:48:32Z",
-      "etag": "W/\"8f162e4d6a3b90b76e5ca312f4d03a9b\""
+      "fetched_at": "2026-12-07T20:20:25Z",
+      "etag": "W/\"a1ee1c4e28eae1904a3a44c8ce8da2bb\""
     }
   },
   "errors": {
